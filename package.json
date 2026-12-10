@@ -27,11 +27,11 @@
     "docs:screenshots": "playwright test -c playwright.docs.config.ts"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.0",
-    "@types/node": "^22.20.5",
-    "oxlint": "^1.92.0",
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^22.20.7",
+    "oxlint": "^1.96.0",
     "typescript": "~7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22"
